@@ -6,6 +6,7 @@
 1. Scalability: It must also be suitable for major events and still provide a reliable response time
 1. Interoperability: Interfaces to other systems must be easy to integrate
 1. Usability: e.g. no questions with every input
+1. Offline Capability
 
 ## Features
 ### Manage Competitors
@@ -40,5 +41,7 @@ Management of competitors include:
   * printouts of results
     * support of bon printers
     * managing templates
+  * deployment of web results
+    * support for live results
 * analysis of missing competitors
 
