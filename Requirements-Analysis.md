@@ -1,4 +1,8 @@
 # Requirements for orienteering event tool
+## Organizational
+### Issues
+* [#2](../issues/2)
+
 ## Preliminary Design Criterias
 
 1. Reliability: One must be able to rely on the fact that the data are processed correctly according to the implemented rules
