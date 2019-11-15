@@ -31,6 +31,8 @@ Management of competitors include:
 * manage basic competition data (add, remove, edit, import basic data)
 * support different types of competitions: single, team, relay, score
   * multi-day or stages mode
+* entries
+  * automatic categorization of entries based on deadlines (late entries)
 * classes (special case: age classes)
 * routes and control points
 * start times
@@ -42,12 +44,18 @@ Management of competitors include:
 
 ### Operational Tasks during Competitions
 * reading in data of competitors
+  * support SI-Cards
 * checking if competitor successfully completed the course (e.g. by a flexible dynamic rule set)
 * supervise execution
-  * dynamically configure alarms on controls when there is a striking accumulation of mispunshes 
+  * dynamically configure alarms on controls when there is a striking accumulation of mispunshes
+  * automatic warning when competitor is over max. expected time
+  * disqualification of competitors 
 * support speaker
+  * support of radio controls
 * editing courses
   * stolen/not working/wrongly positioned controls
+  * graphical editing ofvroutes and control points
+  * automatic recalculation of results
 * results
   * produce diffenernt results (e.g. seperate championships, open category)
   * support different modes of resulting time or point calculation
@@ -56,5 +64,6 @@ Management of competitors include:
     * managing templates
   * deployment of web results
     * support for live results
+  * displaying live results
 * analysis of missing competitors
 
