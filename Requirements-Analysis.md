@@ -10,7 +10,7 @@
 1. Scalability: It must also be suitable for major events and still provide a reliable response time
 1. Interoperability: Interfaces to other systems must be easy to integrate
 1. Usability: e.g. no questions with every input
-1. Offline Capability
+1. Offline Capability: no dependencies on remote services, so competitions can take place in remote areas
 
 ## Features
 ### Manage Competitors
@@ -29,19 +29,28 @@ Management of competitors include:
 
 ### Management of Competitions
 * manage basic competition data (add, remove, edit, import basic data)
+* support different types of competitions: single, team, relay, score
+  * multi-day or stages mode
 * classes (special case: age classes)
 * routes and control points
 * start times
+  * optimization based on ruleset
+  * define time ranges for some competitors (requests to start early or late)
 * payment and bills
+  * bill printing
+  * ? support online payment
 
-### Operational Tasks in Competitions
+### Operational Tasks during Competitions
 * reading in data of competitors
 * checking if competitor successfully completed the course (e.g. by a flexible dynamic rule set)
 * supervise execution
+  * dynamically configure alarms on controls when there is a striking accumulation of mispunshes 
 * support speaker
 * editing courses
+  * stolen/not working/wrongly positioned controls
 * results
   * produce diffenernt results (e.g. seperate championships, open category)
+  * support different modes of resulting time or point calculation
   * printouts of results
     * support of bon printers
     * managing templates
