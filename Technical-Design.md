@@ -7,4 +7,5 @@ The frontend communicates with the backend by a Rest-API
 
 Frontend: React with Typescript
 Backend: Python, Flask, Gunicorn
+ORM: SQLAlchemy
 Database: Postgres
