@@ -24,8 +24,10 @@ Management of competitors include:
   * management of regions/states
 * optional assignment to sports associations
   * for evaluating championships
+* optional assignment of different rank points (for start list creation, check team rules, ...) 
 * management of identification (e.g. chip- or bib number)
 * management of teams (e.g. for relay or team competitions)
+  * crud and check team rules 
 
 ### Management of Competitions
 * manage basic competition data (add, remove, edit, import basic data)
@@ -41,6 +43,11 @@ Management of competitors include:
 * payment and bills
   * bill printing
   * ? support online payment
+* bookings of additional things
+  * SI card
+  * accomodation (hardfloor, camping, ...)
+  * food offer (breakfast, dinner, ...)
+
 
 ### Operational Tasks during Competitions
 * reading in data of competitors
@@ -57,8 +64,8 @@ Management of competitors include:
   * graphical editing ofvroutes and control points
   * automatic recalculation of results
 * results
-  * produce diffenernt results (e.g. seperate championships, open category)
-  * support different modes of resulting time or point calculation
+  * produce different results (e.g. separate championships, open category)
+  * support different modes of resulting time or point calculation, split times
   * printouts of results
     * support of bon printers
     * managing templates
@@ -66,4 +73,8 @@ Management of competitors include:
     * support for live results
   * displaying live results
 * analysis of missing competitors
+* analysis of unlikely results/split times
 
+### Import/Export
+* read/write IOF Data Standard <https://github.com/international-orienteering-federation/datastandard-v3> files 
+* import of different rank points of competitors (Germany: Bundesrangliste)
