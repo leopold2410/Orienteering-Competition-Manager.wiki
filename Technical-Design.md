@@ -6,7 +6,9 @@ The application will be designed in a 3-tier layered architecture:
 ## Frontend
 
 The project will deliver a web-based frontend. 
-Technology: React with Typescript
+* Language: Typescript 
+* Framework: React with Typescript
+* Testing: jest and react-testing-library
 
 The web-app will be hosted on a separate webserver e.g. nginx 
 
@@ -28,6 +30,7 @@ The PATCH version is for the API always the highest available, therefore patch v
 * Api-Framework: Masonite
 * Appserver: Gunicorn
 * ORM: Orator
+* Testing: pytest
 
 ## Database
 
