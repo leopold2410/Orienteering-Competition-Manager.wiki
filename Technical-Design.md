@@ -5,7 +5,7 @@ The application will be designed in a 3-tier layered architecture:
 
 ## Frontend
 
-The project will deliver a webbased frontend. 
+The project will deliver a web-based frontend. 
 Technology: React with Typescript
 
 ## API
@@ -14,18 +14,18 @@ So it is possible to write othe frontend applications against this API.
 
 ### Versioning
 The versioning is exposed through the URI-path e.g /v2.0/competitions
-The versioning scheme works according to [sematic versioning](https://semver.org/) with 3 parts: MAJOR.MINOR.PATCH
+The versioning scheme works according to [semantic versioning](https://semver.org/) with 3 parts: MAJOR.MINOR.PATCH
 
 The MAJOR number is changed when there are incompatible API changes: the structure of requests and payload changes. Changes might be additional compulsory fields, removal of fields, and so on.
-The MINOR number changes when compatibe changes to the API are published: additional features are added, optional fields in payload or requests
+The MINOR number changes when compatible changes to the API are published: additional features are added, optional fields in payload or requests
 The PATCH version is for the API always the highest available, therefore patch versions in URI-paths are ignored.
 
 ## Backend
 
 * Programming Language: Python
-* Api-Framework: Flask, Flask-Restful, Swagger
+* Api-Framework: Masonite
 * Appserver: Gunicorn
-* ORM: SQLAlchemy
+* ORM: Orator
 
 ## Database
 
