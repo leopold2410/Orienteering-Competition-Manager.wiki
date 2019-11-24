@@ -8,12 +8,14 @@ The application will be designed in a 3-tier layered architecture:
 The project will deliver a web-based frontend. 
 Technology: React with Typescript
 
+The web-app will be hosted on a separate webserver e.g. nginx 
+
 ## API
 The frontend communicates with the backend by a Rest-API. The API-system will be documented using OpenAPI.
 So it is possible to write othe frontend applications against this API.
 
 ### Versioning
-The versioning is exposed through the URI-path e.g /v2.0/competitions
+The versioning is exposed through the URI-path e.g /api/v1.0.0/competitions
 The versioning scheme works according to [semantic versioning](https://semver.org/) with 3 parts: MAJOR.MINOR.PATCH
 
 The MAJOR number is changed when there are incompatible API changes: the structure of requests and payload changes. Changes might be additional compulsory fields, removal of fields, and so on.
