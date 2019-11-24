@@ -10,10 +10,12 @@ Install pytest module
 I use [pycharm community edition](https://www.jetbrains.com/pycharm/) for editing the python project:
 
 Install snap package manager if you do not already have it:
+
 `apt install snapd`
 
 Install pycharm community edition:
-`snap install pycharm-community --classic
+
+`snap install pycharm-community --classic`
 
 ## Install database
  I use postgres here, therefore install postgres and development libraries (needed later to compile psycopg2):
@@ -44,18 +46,25 @@ Install psycopg2 python module:
 ##Install masonite tooling
 
 First install masonite-cli:
+
 `pip install masonite-cli --user`
 
 ## Setting up Api-Gateway
 
 Then go to the directory backend/api-gateway and execute:
+
 `craft install`
+
 to install all dependencies
 
 Migrate Database
+
 `craft migrate`
 
-Api-Gateway is now ready to use: Happy hacking!
+Api-Gateway is now ready to use.
 
+Tests can be executed from backend/api-gateway by issuing following command:
 
-`
+`python3 -m pytest`
+
+Happy hacking!
