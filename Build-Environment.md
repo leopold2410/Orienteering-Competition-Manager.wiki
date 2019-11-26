@@ -1,0 +1,1 @@
+[CI for project](https://travis-ci.com/leopold2410/Orienteering-Competition-Manager)
