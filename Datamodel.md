@@ -23,7 +23,7 @@
 
 * The Event is the central entity, it might provide multiple stages (Races) and eventservices. 
 * Fee: Fees are an amount of money which must be paid to consume services or for entry. The Event provides the fee definitions (different fee levels according to a registry deadline) 
-* Race: An Event might provide one to multiple Races. 
+* Race: An Event might provide one to multiple Races. A Race might provide additional Services (e.g.: rental of control cards) 
 * Service: An Event provides Services for participants. Services are identified by name and might be accomodation or additional activities. A Service provides Fees for booking this service
 * EventEntry: A person can register to an Event in form of an EventEntry
 * EventServiceBooking:  for an EventEntry additional services might be booked (more on this topic you will find in the section Fees and Billing)
