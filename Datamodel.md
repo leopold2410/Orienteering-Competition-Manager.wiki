@@ -17,5 +17,15 @@
 * The OrgamizationType is identified by name and might be national association, regional association, etc.
 * There are different rankings (e.g.: IOF, BRL, Parktour). Each Ranking has its own RankingClasses. The Competitor earns ranking points through races, where he/she starts in a specific race class. This race class might differ to the ranking class but there must be an compatibility matching to the ranking class.
 * A Competitor has some ControlCards assigned. A ControlCard is a system capable of time tracking and tracking of control points along the course 
-  
+
+## Event
+![](https://github.com/leopold2410/Orienteering-Competition-Manager/blob/InitialDatamodel/doc/Event.jpg)
+
+* The Event is the central entity, it might provide multiple stages (Races) and eventservices. 
+* Fee: Fees are an amount of money which must be paid to consume services or for entry. The Event provides the fee definitions (different fee levels according to a registry deadline) 
+* Race: An Event might provide one to multiple Races. 
+* Service: An Event provides Services for participants. Services are identified by name and might be accomodation or additional activities. A Service provides Fees for booking this service
+* EventEntry: A person can register to an Event in form of an EventEntry
+* EventServiceBooking:  for an EventEntry additional services might be booked (more on this topic you will find in the section Fees and Billing)
+
 Designed with [Umlet](https://www.umlet.com/)
